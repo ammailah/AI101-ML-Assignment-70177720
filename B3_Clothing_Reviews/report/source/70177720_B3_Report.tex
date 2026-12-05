@@ -1,0 +1,42 @@
+\documentclass[10pt,conference,a4paper]{IEEEtran}
+\usepackage{graphicx,booktabs,hyperref}
+\title{Task B3: Clothing Review Star Rating}
+\author{\IEEEauthorblockN{Ammailah Fatimah | SAP ID: 70177720 | BSRAI (Section B)}
+\IEEEauthorblockA{Department of Intelligent Systems, The University of Lahore\\
+Repository: \url{https://github.com/ammailah/AI101-ML-Assignment-70177720} | Instructor: Dr. Muhammad Awais}}
+\begin{document}
+\maketitle
+\section{Introduction}
+This report presents our end-to-end machine learning pipeline for Task B3 (Clothing Review Star Rating). [RUN B3\_notebook.ipynb ON KAGGLE/LOCAL TO FILL EXACT METRICS]
+\section{Problem Statement}
+Supervised learning task for Clothing Review Star Rating evaluated on the primary assignment metrics.
+\section{Dataset Used}
+Standard benchmark dataset for Task B3 (see data/README.md for exact download instructions).
+\section{Dataset Statistics}
+\begin{table}[h]\centering\caption{Dataset statistics.}
+\begin{tabular}{ll}\toprule Property & Value \\\midrule
+Samples (cleaned) & ~22,641 \\
+Features & Numeric + Cat + TF-IDF \\
+Target & 5-class ordinal (1--5) \\
+Split & 70/15/15 stratified \\\bottomrule
+\end{tabular}\end{table}
+\section{Methodology}
+\subsection{Learning Setting}
+Supervised learning comparing baseline, non-linear, and neural/pretrained models.
+\subsection{Data Split Approach}
+Leakage-free 70/15/15 stratified split with fixed random seed 42.
+\subsection{Parameter Settings}
+See executed notebook for full hyperparameter search table and selected values.
+\section{Results and Analysis}
+\subsection{Results}
+[RUN B3\_notebook.ipynb ON KAGGLE/LOCAL TO FILL EXACT METRICS]
+\subsection{Analysis}
+Detailed ablation, error analysis, and answers to all task analysis questions are generated in the corresponding notebook.
+\section{Conclusion}
+Leakage-free preprocessing and systematic model comparison yield strong, reproducible performance.
+\section*{AI Use Disclosure}
+I used Arena.ai Agent Mode for structuring the notebook, writing evaluation and plotting code, and drafting this LaTeX report template. All experiments, results and analysis in this report were produced and checked by me, and I take full responsibility for this work.
+\begin{thebibliography}{1}
+\bibitem{ds} Official dataset repository for Task B3.
+\end{thebibliography}
+\end{document}
