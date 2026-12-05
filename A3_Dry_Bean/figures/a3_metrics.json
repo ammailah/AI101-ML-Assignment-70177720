@@ -1,0 +1,74 @@
+{
+  "n_samples": 13611,
+  "n_train": 9527,
+  "n_val": 2042,
+  "n_test": 2042,
+  "classes": [
+    "BARBUNYA",
+    "BOMBAY",
+    "CALI",
+    "DERMASON",
+    "HOROZ",
+    "SEKER",
+    "SIRA"
+  ],
+  "class_counts": {
+    "DERMASON": 3546,
+    "SIRA": 2636,
+    "SEKER": 2027,
+    "HOROZ": 1928,
+    "CALI": 1630,
+    "BARBUNYA": 1322,
+    "BOMBAY": 522
+  },
+  "results": [
+    {
+      "Model": "LogReg (None)",
+      "Best_Params": "C=10.0",
+      "Val_MacroF1": 0.9388,
+      "Test_Acc": 0.9187,
+      "Test_MacroF1": 0.9308,
+      "Test_WeightedF1": 0.9189
+    },
+    {
+      "Model": "LogReg (Balanced)",
+      "Best_Params": "C=10.0, balanced",
+      "Val_MacroF1": 0.9349,
+      "Test_Acc": 0.9119,
+      "Test_MacroF1": 0.9271,
+      "Test_WeightedF1": 0.9122
+    },
+    {
+      "Model": "SVM (RBF)",
+      "Best_Params": "C=10.0",
+      "Val_MacroF1": 0.9397,
+      "Test_Acc": 0.9256,
+      "Test_MacroF1": 0.936,
+      "Test_WeightedF1": 0.9256
+    },
+    {
+      "Model": "Random Forest",
+      "Best_Params": "n=200, depth=None",
+      "Val_MacroF1": 0.9338,
+      "Test_Acc": 0.9202,
+      "Test_MacroF1": 0.9318,
+      "Test_WeightedF1": 0.9201
+    },
+    {
+      "Model": "MLP",
+      "Best_Params": "hidden=(64, 32)",
+      "Val_MacroF1": 0.9405,
+      "Test_Acc": 0.9207,
+      "Test_MacroF1": 0.9319,
+      "Test_WeightedF1": 0.9206
+    }
+  ],
+  "best_model": "SVM (RBF)",
+  "pca_study": {
+    "2": 0.8732,
+    "4": 0.8987,
+    "8": 0.936,
+    "12": 0.936,
+    "16": 0.936
+  }
+}
