@@ -1,0 +1,120 @@
+{
+  "n_samples": 1030,
+  "n_train": 824,
+  "n_test": 206,
+  "target_mean": 35.82,
+  "target_std": 16.71,
+  "target_min": 2.33,
+  "target_max": 82.6,
+  "rows_raw": [
+    {
+      "Features": "Raw (8)",
+      "Model": "Linear Regression",
+      "Best_Params": "{}",
+      "CV_RMSE": 10.627,
+      "CV_Std": 0.477,
+      "MAE": 7.746,
+      "RMSE": 9.796,
+      "R2": 0.6276
+    },
+    {
+      "Features": "Raw (8)",
+      "Model": "Poly + Ridge",
+      "Best_Params": "{'poly__degree': 3, 'reg__alpha': 1.0}",
+      "CV_RMSE": 6.222,
+      "CV_Std": 0.514,
+      "MAE": 4.93,
+      "RMSE": 7.093,
+      "R2": 0.8047
+    },
+    {
+      "Features": "Raw (8)",
+      "Model": "Random Forest",
+      "Best_Params": "{'reg__max_depth': None, 'reg__n_estimators': 300}",
+      "CV_RMSE": 5.284,
+      "CV_Std": 0.399,
+      "MAE": 3.789,
+      "RMSE": 5.541,
+      "R2": 0.8809
+    },
+    {
+      "Features": "Raw (8)",
+      "Model": "Gradient Boosting",
+      "Best_Params": "{'reg__learning_rate': 0.1, 'reg__max_depth': 4, 'reg__n_estimators': 350}",
+      "CV_RMSE": 4.822,
+      "CV_Std": 0.508,
+      "MAE": 2.878,
+      "RMSE": 4.422,
+      "R2": 0.9241
+    },
+    {
+      "Features": "Raw (8)",
+      "Model": "MLP Regressor",
+      "Best_Params": "{'reg__alpha': 0.001, 'reg__hidden_layer_sizes': (128, 64)}",
+      "CV_RMSE": 5.711,
+      "CV_Std": 0.7,
+      "MAE": 4.458,
+      "RMSE": 5.827,
+      "R2": 0.8682
+    }
+  ],
+  "rows_eng": [
+    {
+      "Features": "Engineered (10)",
+      "Model": "Linear Regression",
+      "Best_Params": "{}",
+      "CV_RMSE": 7.036,
+      "CV_Std": 0.533,
+      "MAE": 5.289,
+      "RMSE": 6.573,
+      "R2": 0.8323
+    },
+    {
+      "Features": "Engineered (10)",
+      "Model": "Poly + Ridge",
+      "Best_Params": "{'poly__degree': 3, 'reg__alpha': 10.0}",
+      "CV_RMSE": 4.855,
+      "CV_Std": 0.516,
+      "MAE": 4.066,
+      "RMSE": 5.762,
+      "R2": 0.8712
+    },
+    {
+      "Features": "Engineered (10)",
+      "Model": "Random Forest",
+      "Best_Params": "{'reg__max_depth': None, 'reg__n_estimators': 300}",
+      "CV_RMSE": 5.296,
+      "CV_Std": 0.308,
+      "MAE": 3.695,
+      "RMSE": 5.388,
+      "R2": 0.8873
+    },
+    {
+      "Features": "Engineered (10)",
+      "Model": "Gradient Boosting",
+      "Best_Params": "{'reg__learning_rate': 0.1, 'reg__max_depth': 4, 'reg__n_estimators': 350}",
+      "CV_RMSE": 4.794,
+      "CV_Std": 0.373,
+      "MAE": 2.775,
+      "RMSE": 4.217,
+      "R2": 0.931
+    },
+    {
+      "Features": "Engineered (10)",
+      "Model": "MLP Regressor",
+      "Best_Params": "{'reg__alpha': 0.01, 'reg__hidden_layer_sizes': (128, 64)}",
+      "CV_RMSE": 5.099,
+      "CV_Std": 0.36,
+      "MAE": 3.808,
+      "RMSE": 5.348,
+      "R2": 0.889
+    }
+  ],
+  "best_model": "Gradient Boosting",
+  "age_mae": {
+    "<=7d": 2.767,
+    "8-28d": 3.199,
+    "29-90d": 1.983,
+    ">90d": 2.267
+  }
+}
