@@ -1,0 +1,79 @@
+{
+  "n_samples": 569,
+  "n_train": 455,
+  "n_test": 114,
+  "n_malignant": 212,
+  "n_benign": 357,
+  "high_corr_dropped": 10,
+  "results": [
+    {
+      "Model": "Logistic Regression",
+      "Best_Params": "{'clf__C': 1.0}",
+      "CV_AUC_Mean": 0.9958,
+      "CV_AUC_Std": 0.0047,
+      "Accuracy": 0.9649,
+      "Precision": 0.975,
+      "Recall": 0.9286,
+      "F1": 0.9512,
+      "ROC_AUC": 0.996
+    },
+    {
+      "Model": "SVM (RBF)",
+      "Best_Params": "{'clf__C': 10.0, 'clf__gamma': 0.01}",
+      "CV_AUC_Mean": 0.9954,
+      "CV_AUC_Std": 0.0053,
+      "Accuracy": 0.9825,
+      "Precision": 1.0,
+      "Recall": 0.9524,
+      "F1": 0.9756,
+      "ROC_AUC": 0.996
+    },
+    {
+      "Model": "Random Forest",
+      "Best_Params": "{'clf__max_depth': 10, 'clf__n_estimators': 100}",
+      "CV_AUC_Mean": 0.989,
+      "CV_AUC_Std": 0.0068,
+      "Accuracy": 0.9737,
+      "Precision": 1.0,
+      "Recall": 0.9286,
+      "F1": 0.963,
+      "ROC_AUC": 0.9929
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Best_Params": "{'clf__learning_rate': 0.1, 'clf__max_depth': 3, 'clf__n_estimators': 200}",
+      "CV_AUC_Mean": 0.9912,
+      "CV_AUC_Std": 0.0057,
+      "Accuracy": 0.9649,
+      "Precision": 1.0,
+      "Recall": 0.9048,
+      "F1": 0.95,
+      "ROC_AUC": 0.9954
+    }
+  ],
+  "best_model": "Logistic Regression",
+  "threshold_study": {
+    "default_precision": 0.975,
+    "default_recall": 0.9286,
+    "default_fn": 3,
+    "default_fp": 1,
+    "tuned_threshold": 0.4904,
+    "tuned_precision": 0.9756,
+    "tuned_recall": 0.9524,
+    "tuned_fn": 2,
+    "tuned_fp": 1
+  },
+  "reduced_ablation": {
+    "n_features": 20,
+    "f1": 0.963,
+    "recall": 0.9286,
+    "auc": 0.9944
+  },
+  "top_features": {
+    "worst area": 0.1514,
+    "worst concave points": 0.1265,
+    "worst radius": 0.0935,
+    "worst perimeter": 0.0836,
+    "mean concave points": 0.0811
+  }
+}
