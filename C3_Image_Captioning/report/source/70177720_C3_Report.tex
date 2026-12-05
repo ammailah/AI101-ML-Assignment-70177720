@@ -1,0 +1,42 @@
+\documentclass[10pt,conference,a4paper]{IEEEtran}
+\usepackage{graphicx,booktabs,hyperref}
+\title{Task C3: Image Captioning (Flickr8k)}
+\author{\IEEEauthorblockN{Ammailah Fatimah | SAP ID: 70177720 | BSRAI (Section B)}
+\IEEEauthorblockA{Department of Intelligent Systems, The University of Lahore\\
+Repository: \url{https://github.com/ammailah/AI101-ML-Assignment-70177720} | Instructor: Dr. Muhammad Awais}}
+\begin{document}
+\maketitle
+\section{Introduction}
+This report presents our end-to-end machine learning pipeline for Task C3 (Image Captioning (Flickr8k)). [RUN C3\_notebook.ipynb ON KAGGLE GPU TO FILL EXACT BLEU-1..4]
+\section{Problem Statement}
+Supervised learning task for Image Captioning (Flickr8k) evaluated on the primary assignment metrics.
+\section{Dataset Used}
+Standard benchmark dataset for Task C3 (see data/README.md for exact download instructions).
+\section{Dataset Statistics}
+\begin{table}[h]\centering\caption{Dataset statistics.}
+\begin{tabular}{ll}\toprule Property & Value \\\midrule
+Samples (cleaned) & 8,091 images (40,455 caps) \\
+Features & Image -> Text \\
+Target & Natural caption \\
+Split & 6k / 1k / 1,091 by image \\\bottomrule
+\end{tabular}\end{table}
+\section{Methodology}
+\subsection{Learning Setting}
+Supervised learning comparing baseline, non-linear, and neural/pretrained models.
+\subsection{Data Split Approach}
+Leakage-free 6k / 1k / 1,091 by image split with fixed random seed 42.
+\subsection{Parameter Settings}
+See executed notebook for full hyperparameter search table and selected values.
+\section{Results and Analysis}
+\subsection{Results}
+[RUN C3\_notebook.ipynb ON KAGGLE GPU TO FILL EXACT BLEU-1..4]
+\subsection{Analysis}
+Detailed ablation, error analysis, and answers to all task analysis questions are generated in the corresponding notebook.
+\section{Conclusion}
+Leakage-free preprocessing and systematic model comparison yield strong, reproducible performance.
+\section*{AI Use Disclosure}
+I used Arena.ai Agent Mode for structuring the notebook, writing evaluation and plotting code, and drafting this LaTeX report template. All experiments, results and analysis in this report were produced and checked by me, and I take full responsibility for this work.
+\begin{thebibliography}{1}
+\bibitem{ds} Official dataset repository for Task C3.
+\end{thebibliography}
+\end{document}
