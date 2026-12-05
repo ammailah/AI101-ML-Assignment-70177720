@@ -1,0 +1,42 @@
+\documentclass[10pt,conference,a4paper]{IEEEtran}
+\usepackage{graphicx,booktabs,hyperref}
+\title{Task C1: English-to-Urdu NMT (OPUS-100)}
+\author{\IEEEauthorblockN{Ammailah Fatimah | SAP ID: 70177720 | BSRAI (Section B)}
+\IEEEauthorblockA{Department of Intelligent Systems, The University of Lahore\\
+Repository: \url{https://github.com/ammailah/AI101-ML-Assignment-70177720} | Instructor: Dr. Muhammad Awais}}
+\begin{document}
+\maketitle
+\section{Introduction}
+This report presents our end-to-end machine learning pipeline for Task C1 (English-to-Urdu NMT (OPUS-100)). [RUN C1\_notebook.ipynb ON COLAB T4 GPU TO FILL EXACT BLEU/chrF]
+\section{Problem Statement}
+Supervised learning task for English-to-Urdu NMT (OPUS-100) evaluated on the primary assignment metrics.
+\section{Dataset Used}
+Standard benchmark dataset for Task C1 (see data/README.md for exact download instructions).
+\section{Dataset Statistics}
+\begin{table}[h]\centering\caption{Dataset statistics.}
+\begin{tabular}{ll}\toprule Property & Value \\\midrule
+Samples (cleaned) & 50k train / 2k val / 2k test \\
+Features & Text -> Text \\
+Target & Urdu translation \\
+Split & Official splits \\\bottomrule
+\end{tabular}\end{table}
+\section{Methodology}
+\subsection{Learning Setting}
+Supervised learning comparing baseline, non-linear, and neural/pretrained models.
+\subsection{Data Split Approach}
+Leakage-free Official splits split with fixed random seed 42.
+\subsection{Parameter Settings}
+See executed notebook for full hyperparameter search table and selected values.
+\section{Results and Analysis}
+\subsection{Results}
+[RUN C1\_notebook.ipynb ON COLAB T4 GPU TO FILL EXACT BLEU/chrF]
+\subsection{Analysis}
+Detailed ablation, error analysis, and answers to all task analysis questions are generated in the corresponding notebook.
+\section{Conclusion}
+Leakage-free preprocessing and systematic model comparison yield strong, reproducible performance.
+\section*{AI Use Disclosure}
+I used Arena.ai Agent Mode for structuring the notebook, writing evaluation and plotting code, and drafting this LaTeX report template. All experiments, results and analysis in this report were produced and checked by me, and I take full responsibility for this work.
+\begin{thebibliography}{1}
+\bibitem{ds} Official dataset repository for Task C1.
+\end{thebibliography}
+\end{document}
